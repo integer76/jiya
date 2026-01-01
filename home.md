@@ -20,8 +20,8 @@ body {
     margin-bottom: 40px;
 }
 .hero h1 {
-    font-size: 3em;
-    margin-bottom: 10px;
+    font-size: 3.5em;
+    margin-bottom: 5px;
     color: white !important;
     border-bottom: none !important;
 }

@@ -20,6 +20,25 @@
     .poster-grid {
         grid-template-columns: 1fr;
     }
+    
+    /* Mobile Header Fixes - Prevent awkward breaks and adjust size */
+    .poster-header {
+        font-size: 2.2em !important; /* Smaller size for mobile */
+        padding: 20px 10px !important;
+        word-break: keep-all; /* Keeps words together */
+        line-height: 1.3;
+    }
+    .poster-sub {
+        font-size: 0.5em !important;
+        margin-top: 10px !important;
+        line-height: 1.5;
+        word-break: keep-all;
+    }
+    
+    /* Mobile Card Title Fixes */
+    .card-title {
+        font-size: 1.5em !important;
+    }
 }
 
 /* Main Header */
@@ -300,6 +319,7 @@ ul.check-list li::before {
 </div>
 
 <br><hr><br>
+<center><a href="?page=home" style="padding: 10px 20px; background: #333; color: white; text-decoration: none; border-radius: 5px;">🏠 홈으로 돌아가기</a></center>
 
 ### 구조화 (Mermaid)
 
